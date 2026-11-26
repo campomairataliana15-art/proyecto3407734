@@ -1,0 +1,57 @@
+.calculadora {
+  width: 280px;
+  margin: 40px auto;
+  padding: 20px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #ff7eb3, #65c7f7);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  font-family: Arial, sans-serif;
+}
+
+.pantalla {
+  background-color: rgba(255, 255, 255, 0.25);
+  color: white;
+  font-size: 40px;
+  text-align: right;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 18px;
+  overflow: hidden;
+}
+
+.teclado {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.btn {
+  border: none;
+  border-radius: 12px;
+  font-size: 20px;
+  padding: 15px 0;
+  cursor: pointer;
+  color: white;
+  font-weight: bold;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+
+.btn-num {
+  background-color: rgba(43, 134, 197, 0.55);
+}
+
+.btn-fn {
+  background-color: rgba(255, 117, 140, 0.75);
+}
+
+.btn-op {
+  background: linear-gradient(135deg, #ff4b91, #3b82f6);
+}
+
+.btn-cero {
+  grid-column: span 2;
+}

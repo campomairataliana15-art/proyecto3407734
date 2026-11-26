@@ -1,0 +1,19 @@
+.btn-primary {
+  background: linear-gradient(135deg, #7887ff, #6871e7);
+  color: white;
+  border: 0;
+  border-radius: 12px;
+  padding: 12px 18px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 8px 20px #6575ee40;
+  transition: transform .15s, filter .15s;
+}
+
+.btn-primary:hover {
+  filter: brightness(1.08);
+}
+
+.btn-primary:active {
+  transform: translateY(1px);
+}

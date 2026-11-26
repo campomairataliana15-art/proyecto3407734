@@ -1,0 +1,83 @@
+.contenedor {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background: linear-gradient(135deg, #fff5f8 0%, #f8f0fc 100%);
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(214, 51, 132, 0.12);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border: 2px solid #f3d9fa;
+}
+
+.contenedor h1 {
+    text-align: center;
+    color: #9c36b5;
+    font-size: 2.3rem;
+    margin-bottom: 25px;
+    text-shadow: 1px 1px 2px rgba(214, 51, 132, 0.2);
+    letter-spacing: 1px;
+}
+
+.contenedor table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.contenedor thead {
+    background: linear-gradient(90deg, #e64980 0%, #ae3ec9 100%);
+    color: #ffffff;
+}
+
+.contenedor th {
+    padding: 16px;
+    text-align: center;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+.contenedor td {
+    padding: 15px;
+    text-align: center;
+    color: #495057;
+    font-size: 1.05rem;
+    border-bottom: 1px solid #f8f0fc;
+    vertical-align: middle;
+}
+
+.contenedor td:first-child {
+    font-weight: bold;
+    color: #d63384;
+}
+
+.contenedor td:nth-child(3) {
+    font-weight: 600;
+    color: #5f3dc4;
+}
+
+.contenedor tbody tr {
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.contenedor tbody tr:hover {
+    background-color: #fff0f6;
+}
+
+.contenedor img {
+    width: 75px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid #fcc419; /* Borde dorado */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.contenedor img:hover {
+    transform: scale(1.1);
+}
