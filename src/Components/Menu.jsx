@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import { Link, NavLink } from "react-router-dom";
 
 function Menu() {
   return (
@@ -36,6 +36,21 @@ function Menu() {
               <Link className="nav-link" to="/contacto">
                 Contacto
               </Link>
+            </li>
+            <li className="nav-item">
+              <NavLink className="nav-link" to="/demonslayer">
+                Demonslayer
+              </NavLink>
+            </li>
+            <li className="nav-item">
+              <NavLink className="nav-link" to="/pokemons">
+                Pokemons
+              </NavLink>
+            </li>
+            <li className="nav-item">
+              <NavLink className="nav-link" to="/rickandmorty">
+                RickAndMorty
+              </NavLink>
             </li>
           </ul>
         </div>

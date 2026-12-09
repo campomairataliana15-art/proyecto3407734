@@ -7,7 +7,7 @@ import TarjetaProducto from "./Components/TarjetaProducto"
 import PruebaInteractiva from "./Components/PruebaInteractiva"
 import { Tablas } from "./Components/tablas"
 import { Series } from "./Components/Series"
-import  {Catalogo} from "./Components/Catalogo"
+import { Catalogo } from "./Components/Catalogo"
 
 import { Routes, Route } from "react-router-dom"
 import Menu from "./Components/Menu"
@@ -15,16 +15,23 @@ import Inicio from "./pages/Inicio"
 import Productos from "./pages/Producto"
 import Contacto from "./pages/Contacto"
 
+import PokeApiTable from "./pages/PokeApiTable"
+import Demonslayer from "./pages/demonslayer"
+import RickAndMorty from "./pages/RickAndMorty"
+
 function App() {
   const [mostrarTarjetaUsuario, setMostrarTarjetaUsuario] = useState(true)
 
   return (
     <>
-      <Menu/>
+      <Menu />
       <Routes>
         <Route path="/" element={<Inicio />} />
         <Route path="/productos" element={<Productos />} />
         <Route path="/contacto" element={<Contacto />} />
+        <Route path="/pokemons" element={<PokeApiTable />} />
+        <Route path="/demonslayer" element={<Demonslayer />} />
+       <Route path="/rickandmorty" element={<RickAndMorty />} />  
       </Routes>
 
       <hr />
@@ -35,18 +42,18 @@ function App() {
       <Formulario />
       <Boton />
       <hr />
-      <PruebaInteractiva/>
+      <PruebaInteractiva />
       <hr />
       <button onClick={() => setMostrarTarjetaUsuario(!mostrarTarjetaUsuario)}>cambiar</button>
 
-      {mostrarTarjetaUsuario ? 
+      {mostrarTarjetaUsuario ?
         <>
-          <p>Mostrar las tarjetas de usuarios</p> 
+          <p>Mostrar las tarjetas de usuarios</p>
           <TarjetaUsuario nombre={'carlos'} programa={'ADSO'} />
           <TarjetaUsuario nombre={'maria'} programa={'ADSO'} />
-          <TarjetaUsuario nombre={'felipe'} programa={'ADSO'} /> 
+          <TarjetaUsuario nombre={'felipe'} programa={'ADSO'} />
         </>
-       : 
+        :
         <>
           <p>Mostrar las tarjetas de productos</p>
           <TarjetaProducto nombre="rodilleras" precio={60000} categoria="deporte" imagen="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV5ehosa9gTdqaR5L9F74faY2knduZkZwIQK7SAfdacmJQS1b65NWSGbsQ&s=10" />
@@ -54,19 +61,19 @@ function App() {
           <TarjetaProducto nombre="balon " precio={350000} categoria="deporte" imagen="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE7wwfTPT3cPke8F5eVJ9M2i1zxYBt0pg7GMRGaBOiug&s=10" />
         </>
       }
-      
+
       <hr />
       <br />
       <br />
-      <Tablas/>
+      <Tablas />
       <br />
       <br />
-      <Series/>
+      <Series />
 
       <br />
       <br />
-      <Catalogo/>
+      <Catalogo />
     </>
   )
-} 
+}
 export default App
